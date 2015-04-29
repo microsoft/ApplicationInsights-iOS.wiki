@@ -7,3 +7,4 @@
 ### Quick Help
 
 * How to Add a Copy Files Build Phase in Xcode 5
+* How to Add a Run Script Build Phase in Xcode 5

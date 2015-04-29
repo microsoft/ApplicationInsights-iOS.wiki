@@ -57,7 +57,7 @@ The method you added should look something like this:
 
 Save your files and run the application. Click or tap the button that you just added. Your application should crash, and it should look something like in the screenshot.
 
-![TestCrash4.png](/help/assets/bd5ab3719fee4ad6d2d37d7de40953b453de1699/TestCrash4_normal.png)
+![TestCrash4.png](http://support.hockeyapp.net/help/assets/bd5ab3719fee4ad6d2d37d7de40953b453de1699/TestCrash4_normal.png)
 
 ### Examine Crash on Application Insights
 

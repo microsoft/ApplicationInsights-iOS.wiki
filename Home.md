@@ -1,7 +1,7 @@
 ### Overview
 
 * Getting Started
-* [Full README](https://github.com/Microsoft/ApplicationInsights-iOS/blob/master/README.md)
+* [README](https://github.com/Microsoft/ApplicationInsights-iOS/blob/master/README.md)
 
 ### Quick Help
 

@@ -1,8 +1,8 @@
-## Overview
+### Overview
 
 * Getting Started
-* Full README
+* [Full README](https://github.com/Microsoft/ApplicationInsights-iOS/blob/master/README.md)
 
-## Quick Help
+### Quick Help
 
 * How to Add a Copy Files Build Phase in Xcode 5

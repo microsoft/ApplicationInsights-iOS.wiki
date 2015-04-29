@@ -2,6 +2,7 @@
 
 * Getting Started
 * [README](https://github.com/Microsoft/ApplicationInsights-iOS/blob/master/README.md)
+* [Release Notes](https://github.com/Microsoft/ApplicationInsights-iOS/releases)
 
 ### Quick Help
 

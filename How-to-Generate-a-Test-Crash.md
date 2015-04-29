@@ -18,7 +18,7 @@ Determine where you want that button to show up in your application. We'll use a
 
 Drag a button from the object library into your view (if you don't see the object library, first show the utilities pane on the right in Interface Builder, then click the small cube icon at the bottom).
 
-![TestCrash1.png](/help/assets/05147537b7ab7e8ca292724fba2653d381e30353/TestCrash1_normal.png)
+![TestCrash1.png](http://support.hockeyapp.net/help/assets/05147537b7ab7e8ca292724fba2653d381e30353/TestCrash1_normal.png)
 
 ### Add Button Action
 
@@ -29,13 +29,13 @@ Select the button by left-clicking it. Then right-click the button, which brings
  
 Click-and-hold the small circle on the right of the row that you located, and drag a connection into the implementation (`.m`) file of the class that is the owner of the view (if you don't see a split-window with code on the right, press `⌘⌥↩` and make sure the split view shows the right file).
 
-![TestCrash2.png](/help/assets/354f5bec4f251247f91fc768f85c6164bd7a5d09/TestCrash2_normal.png)
+![TestCrash2.png](http://support.hockeyapp.net/help/assets/354f5bec4f251247f91fc768f85c6164bd7a5d09/TestCrash2_normal.png)
 
 ### Name Method
 
 Once dragging ends, Xcode will show a small window asking you to name the method you'd like to add. Give this method a name such as `handleCrashButtonTap` and press the `Connect` button.
 
-![TestCrash3.png](/help/assets/d117d37b813256c79a8f90e23851240d26fe114d/TestCrash3_normal.png)
+![TestCrash3.png](http://support.hockeyapp.net/help/assets/d117d37b813256c79a8f90e23851240d26fe114d/TestCrash3_normal.png)
 
 ### Use -generateTestCrash Method
 

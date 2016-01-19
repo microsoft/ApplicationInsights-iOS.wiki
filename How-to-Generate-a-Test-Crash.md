@@ -49,7 +49,7 @@ The method you added should look something like this:
 
 ```
 - (IBAction)handleCrashButtonTap:(id)sender {
-    [[[MSAIApplicationInsights sharedInstance] crashManager] generateTestCrash];
+    [[MSAICrashManager sharedManager] generateTestCrash];
 }
 ```
 
